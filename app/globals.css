@@ -1,0 +1,108 @@
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1a1f36;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+.sub {
+  margin: 0 0 20px;
+  color: #46506a;
+}
+
+.searchBox {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.searchBox input {
+  border: 1px solid #d7deee;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 15px;
+}
+
+.list {
+  border: 1px solid #d7deee;
+  border-radius: 10px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.item {
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid #eef2fa;
+  background: #fff;
+  text-align: left;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.item:last-child {
+  border-bottom: 0;
+}
+
+.meta {
+  color: #6d7891;
+  font-size: 13px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #d7deee;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+}
+
+.chart {
+  width: 100%;
+  height: 280px;
+}
+
+.scoreGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+}
+
+.pill {
+  padding: 10px;
+  border-radius: 10px;
+  background: #edf2ff;
+}
+
+.error {
+  margin-top: 12px;
+  color: #b42318;
+}
